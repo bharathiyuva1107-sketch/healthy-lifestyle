@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthy Lifestyle</title>
+
+    <style>
+        body {
+            background-color: fadegreen;
+            font-family: Algerian;
+            margin: 0;
+        }
+
+        header {
+            background-color: green;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav {
+            background-color: darkgreen;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        footer {
+            background-color: green;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Healthy Lifestyle</h1>
+        <p>Simple Guide to Stay Healthy and Happy</p>
+    </header>
+
+    <nav style="font-family:Arial;">
+        <a href="#home">Home</a>
+        <a href="#food">Healthy Food</a>
+        <a href="#exercise">Exercise</a>
+        <a href="#routine">Daily Routine</a>
+        <a href="#tips">Health Tips</a>
+    </nav>
+
+    <section id="home">
+        <h2>What is a Healthy Lifestyle?</h2>
+        <p style="font-family:Arial;">
+            A healthy lifestyle means following good habits like eating nutritious food, 
+            doing regular exercise, sleeping well and maintaining mental peace.
+        </p>
+    </section>
+
+    <section id="food">
+        <h2>Healthy Food</h2>
+        <ul style="font-family:Arial;">
+            <li>Fruits and Vegetables</li>
+            <li>Whole Grains</li>
+            <li>Milk and Dairy Products</li>
+            <li>Dry Fruits and Nuts</li>
+            <li>Plenty of Water</li>
+        </ul>
+    </section>
+
+    <section id="exercise">
+        <h2>Exercise</h2>
+        <ol style="font-family:Arial;">
+            <li>Morning Walk</li>
+            <li>Jogging</li>
+            <li>Yoga</li>
+            <li>Stretching</li>
+            <li>Indoor Games</li>
+        </ol>
+    </section>
+
+    <section id="routine">
+        <h2>Daily Routine</h2>
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Activity</th>
+            </tr>
+            <tr>
+                <td>6:00 AM</td>
+                <td>Wake Up</td>
+            </tr>
+            <tr>
+                <td>6:30 AM</td>
+                <td>Exercise</td>
+            </tr>
+            <tr>
+                <td>8:00 AM</td>
+                <td>Healthy Breakfast</td>
+            </tr>
+            <tr>
+                <td>10:00 AM</td>
+                <td>Study / Work</td>
+            </tr>
+            <tr>
+                <td>10:00 PM</td>
+                <td>Sleep</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="tips">
+        <h2>Health Tips</h2>
+        <p>◈Drink enough water every day.</p>
+        <p>◈Eat fresh and natural food.</p>
+        <p>◈Sleep at least 7 to 8 hours.</p>
+        <p>◈Avoid junk food and soft drinks.</p>
+        <p>◈Maintain positive thinking.</p>
+    </section>
+
+    <footer style="font-family:Arial;">
+        <p>Copyright © YB'web 2026|Healthy Lifestyle Website|All rights reserved|YB'S TEAM</p>
+        <p> Contact details:8748962655
+        <p> email Id:bharathiyuva1107@gmail.com
+    </footer>
+
+</body>
+</html>
